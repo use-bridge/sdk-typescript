@@ -23,6 +23,7 @@
   "resolutions": {
     "brace-expansion@npm:^1.1.7": "npm:1.1.21",
     "brace-expansion@npm:^2.0.1": "npm:2.1.7",
+    "cross-spawn": "7.1.1",
     "glob@npm:^10.2.2": "npm:14.0.6",
     "glob@npm:^10.3.10": "npm:14.0.6",
     "glob@npm:^11.0.0": "npm:14.0.6",
@@ -35,7 +36,6 @@
     "nanoid@npm:^3.3.6": "npm:3.3.18",
     "postcss@npm:8.4.31": "npm:8.5.26",
     "source-map-js@npm:^1.2.1": "npm:1.2.2",
-    "tar@npm:^7.4.3": "npm:7.5.24",
     "tmp": "^0.2.7"
   },
   "devDependencies": {
